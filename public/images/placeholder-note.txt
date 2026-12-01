@@ -1,0 +1,4 @@
+Place your profile photo here as:
+  public/images/profile.jpg
+
+The Hero component is already configured to load it from /images/profile.jpg
